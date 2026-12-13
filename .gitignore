@@ -1,0 +1,39 @@
+# Network appliance images
+*.qcow2
+*.vmdk
+*.vdi
+*.ova
+*.iso
+*.bin
+*.image
+*.img
+*.iou
+
+# VMware files
+*.vmem
+*.vmss
+*.nvram
+*.vmx
+*.vmsn
+*.lck
+
+# Credentials and secrets
+.env
+*.pem
+*.key
+secrets/
+credentials/
+
+# GNS3 runtime files
+project-files/
+*.log
+*.pcap
+*.pcapng
+
+# Python
+__pycache__/
+.venv/
+
+# Operating system files
+Thumbs.db
+.DS_Store
