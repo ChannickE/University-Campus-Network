@@ -6,7 +6,7 @@ This directory contains technical incidents encountered during the design, imple
 
 | ID | Incident | Category | Status |
 |---|---|---|---|
-| INC-001 | [VMware vmrun Not Found](001-vmrun-not-found.md) | Software Configuration | Pending validation |
+| INC-001 | [VMware vmrun Not Found](001-vmrun-not-found.md) | Software Configuration | resolved |
 | INC-002 | [Nested Virtualization Failure](002-nested-virtualization.md) | Virtualization | Host remediation verified |
 
 ## Troubleshooting Methodology
